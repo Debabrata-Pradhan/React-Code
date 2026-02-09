@@ -1,0 +1,7 @@
+body{
+  background-color: rgb(170, 173, 130);
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+

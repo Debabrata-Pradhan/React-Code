@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(0, 0, 0);
+    align-items: center;
+    margin: auto;
+    
+    
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+
+}
+.container div{
+    height: 300px;
+    width: 400px;
+    border-radius: 5px;
+    flex: 1;
+    margin: 10PX;
+    background-color: rgb(45, 44, 44);
+    border: 10px;
+    
+
+}
+.container img{
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    padding-top: 3px;
+}
+.container p{
+    padding: 2px 16px;
+}
